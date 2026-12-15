@@ -1,0 +1,32 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+.output
+*.local
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Deployment and framework outputs
+.vercel
+.netlify
+.nitro
+.tanstack
+.kilo
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing
+coverage
